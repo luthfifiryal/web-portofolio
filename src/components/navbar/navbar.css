@@ -1,0 +1,64 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 50px;
+    padding: 15px 30px;
+    background-color: white;
+    border-radius: 50px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+
+}
+
+.link {
+    text-decoration: none;
+    color: black;
+}
+
+.navbarList {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    text-decoration: none;
+    gap: 50px;
+    cursor: pointer;
+}
+
+.navbarList li::after {
+    content: "";
+    display: block;
+    height: 2px;
+    width: 0%;
+    background: black;
+    transition: width 0.5s;
+    transition-delay: 0.2s;
+}
+
+.navbarList li:hover::after {
+    width: 80%;
+}
+
+.navbarButton {
+    padding: 10px 20px;
+    font-size: 15px;
+    text-decoration: none;
+    border: 2px solid black;
+    border-radius: 50px;
+    color: black;
+    transition: ease 0.3s;
+}
+
+.navbarButton:hover {
+    background-color: black;
+    color: white;
+    transition: ease 0.3s;
+}
+
+.navbarName {
+    font-size: 20px;
+    cursor: default;
+}
