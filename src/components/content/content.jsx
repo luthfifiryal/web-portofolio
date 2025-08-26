@@ -10,7 +10,7 @@ const content = () => {
           <div className="name">
             <h3>こんにちは</h3>
             <h2>I'm <span>Luthfi Firyal</span></h2>
-            <h1>And i'm a <span>Web Devloper</span></h1>
+            <h1>And i'm a <span>Web Developer</span></h1>
             <h2>Based in Konoha.</h2>
             <p>As a Web Developer, I focus on creating impactful digital products that blend functionality with design. My goal is to build scalable and high-performing websites that help people connect, share, and grow in the digital world.</p>
           </div>
